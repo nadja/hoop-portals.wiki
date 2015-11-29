@@ -8,6 +8,6 @@ install xcode
 
 install of  
 
-install inspirit
+install inspirit (nm actually used bakercp ofxpseyegrabber)
 
-test signal capture from ir-reflected hoops 
+test signal capture from ir-reflected hoops --> worked pretty well, with autogain autowb
